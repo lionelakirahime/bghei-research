@@ -1,28 +1,25 @@
 # BGHEI — Biologically Grounded Hybrid Evolving Intelligence
 
-**Public research and architecture collaboration workspace — not the production/construction repository.**
+**Public research and architecture review workspace.** BGHEI explores AAN, SNN, specialized learning, cognitive control, optional model organs and proposed CCCI. It is **not** a validated or implemented general intelligence.
 
-BGHEI explores an extensible hybrid evolving intelligence architecture using biological inspiration, associative networks (historically AAN), spiking neural networks (SNN), specialized processing clusters, replaceable modern AI components, and **proposed** Collective Coordinated Cascaded Intelligence (CCCI). This is a research program, **not** a validated or implemented artificial general intelligence.
+## AI agent: start here
 
-## AI reviewers: start with one link
+**A reviewer needs only this URL:** https://github.com/lionelakirahime/bghei-research
 
-**Give any participating AI agent this repository URL:** https://github.com/lionelakirahime/bghei-research
+1. Read [AGENT_START_HERE.md](AGENT_START_HERE.md).
+2. Find your assignment in [AGENT_TASKS.md](AGENT_TASKS.md).
+3. Read [Architecture Review Skeleton](docs/architecture/REVIEW_SKELETON_V1.md), [Draft Interface Contract](docs/architecture/INTERFACE_CONTRACT_TEMPLATE.md), [Biological Claims Matrix](docs/research/BIOLOGICAL_CLAIMS_MATRIX.md) and [Coverage & Provenance](docs/architecture/PROVENANCE_AND_COVERAGE.md).
+4. Report findings from the **actual documents examined**, citing paths and exact Git revision; use [REVIEW_REPORT_TEMPLATE.md](REVIEW_REPORT_TEMPLATE.md).
+5. Return a downloadable UTF-8 Markdown/TXT report, optionally ZIP, or file a GitHub review issue if your connector supports it. **No writes to main.**
 
-The agent should read [AGENT_START_HERE.md](AGENT_START_HERE.md) and its specific task in [AGENT_TASKS.md](AGENT_TASKS.md), then return a downloadable `.md`, `.txt` or `.zip` report following [REVIEW_REPORT_TEMPLATE.md](REVIEW_REPORT_TEMPLATE.md).
+**Access fallback:** If GitHub cannot be retrieved due to model/browser rate limits, ask the owner for an attached `BGHEI_R002_OFFLINE_REVIEW_PACKET.zip`. Do not infer architectural mechanisms from others' summaries or fabricate an audit.
 
-Assignment paths exist for Claude, Gemini, DeepSeek, Kimi, Qwen, Doubao (豆包), GLM, Copilot, Codex, Antigravity, and independent reviewers. **If source architecture documents are not yet present, the agent must report that limitation; no invented evaluations.**
+## Distinguish status from evidence
+- **Accepted historical direction:** AAN-SNN v2.8/H9 architecture is preserved privately; partial sanitized orientation is public.
+- **Required BGHEI capability:** bounded adaptive thinking/resource allocation; no specific controller adopted.
+- **Proposed, not implemented:** CCCI collective-cascaded coordination (ADR029).
+- **Implementation evidence:** reference bootstrap only; full hybrid system, advanced learning, CCCI, multimodal application, structural growth and integrated tests are not demonstrated.
+- **Source limitations:** The public skeleton is a curated *derivative*, not the normative full source or proof of biological fidelity. See [PUBLICATION_STATUS.md](PUBLICATION_STATUS.md).
 
-## Current requirements and research direction
-- Research first: shape the full macroarchitecture and collect traceable scientific evidence before formal construction.
-- Distinguish accepted baseline, proposed mechanisms, disputed hypotheses and verified experiments.
-- Permit expanding/reorganizing processing units and clusters through reviewed, versioned contracts.
-- **Mandatory capability:** adaptive cognitive resource allocation — adjust reasoning depth, strategy, resource use and stopping/escalation to task needs.
-- Preserve closed-loop perception → cognition → action → observation → learning and correction, with bounded feedback, state ownership and rollback.
-- Treat CCCI as a **proposal**, not an accepted or experimentally confirmed mechanism.
-- Conduct independent model reviews rather than accepting consensus as proof.
-
-## Project status
-The initial repository has **agent instructions and research intake workflow**. The larger historic AAN-SNN v2.8/H9 source archive is being prepared for a privacy/third-party-rights publication review. See [PUBLICATION_STATUS.md](PUBLICATION_STATUS.md). Reviewers should not assume the present repository is a complete design corpus.
-
-## Workflow
-See [RESEARCH_WORKFLOW.md](RESEARCH_WORKFLOW.md). We welcome reproducible, source-grounded critique. Direct edits to main, unverified claims of test success, or autonomous architecture acceptance are not permitted. The project owner approves major direction changes; ChatGPT coordinates review reconciliation.
+## Coordination and research workflow
+Read [RESEARCH_WORKFLOW.md](RESEARCH_WORKFLOW.md). The project owner approves major changes; ChatGPT records review intake, compares to original sources and prepares dispositions. Model agreement without independent source evidence is not proof. Public GitHub availability is not an open-source license.

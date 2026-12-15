@@ -1,3 +1,9 @@
+# Active assignments: **Round R002**
+
+**For new reviews, follow [AGENT_TASKS_R002.md](AGENT_TASKS_R002.md), not the archived first-round tasks below.** The first round was limited to six public onboarding documents and three reviewers encountered different access/source limitations. A sanitized source-grounded skeleton is now available.
+
+---
+
 # BGHEI: initial independent review assignments
 
 **Round:** R001 — research-readiness and architecture intake.  

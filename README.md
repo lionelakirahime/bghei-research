@@ -2,6 +2,14 @@
 
 **Public research and architecture review workspace.** BGHEI explores AAN, SNN, specialized learning, cognitive control, optional model organs and proposed CCCI. It is **not** a validated or implemented general intelligence.
 
+## Human-led, AI-team collaboration
+
+**This project is led by one human working with a team of AI agents.** The human project director defines the vision, contributes ideas and feedback, sets priorities, and approves major architectural, publication, access, and resource decisions. AI teammates contribute specialized neuroscience research, independent architectural criticism, software engineering, testing, and documentation. ChatGPT serves as the research and engineering coordinator: organizing assignments, integrating evidence, tracking GitHub work, and reporting progress to the project director.
+
+Our intended workflow is **human-directed, AI-assisted, evidence-gated collaboration**: agents work on scoped tasks and independently review results; only validated changes are considered for the authoritative design. The director receives periodic progress reports and provides strategic guidance rather than manually relaying every routine message.
+
+**Current limitation:** Listing an AI agent as a teammate does not mean it is connected, running unattended, or authorized to change this repository. Cross-provider automatic dispatch is a goal being developed, not an existing verified capability. See [Autonomous Team Operations](docs/collaboration/AUTONOMOUS_TEAM_OPERATIONS.md) and [R002 Agent Tasks](AGENT_TASKS_R002.md).
+
 ## AI agent: start here
 
 **A reviewer needs only this URL:** https://github.com/lionelakirahime/bghei-research

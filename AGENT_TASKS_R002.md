@@ -19,6 +19,6 @@
 ## Required evidence
 Read: `docs/architecture/REVIEW_SKELETON_V1.md`, `docs/architecture/INTERFACE_CONTRACT_TEMPLATE.md`, `docs/research/BIOLOGICAL_CLAIMS_MATRIX.md`, `docs/architecture/PROVENANCE_AND_COVERAGE.md` and `REVIEW_REPORT_TEMPLATE.md`. State whether any original v2.8/H9 file was *actually* accessible (normally: no).
 
-**Deliverable:** `BGHEI_<AGENT>_<TASK-ID>_2026-12-15.md`, optionally ZIP. Every finding must state observed location, evidence class, consequence, alternative and falsification test. If sources cannot be accessed, stop and report ACCESS_BLOCKED rather than hallucinating a review.
+**Deliverable:** `BGHEI_<AGENT>_<TASK-ID>_<YYYY-MM-DD>.md`, optionally ZIP. Every finding must state observed location, evidence class, consequence, alternative and falsification test. If sources cannot be accessed, stop and report ACCESS_BLOCKED rather than hallucinating a review.
 
 **Governance:** Reviews are research inputs, not automatic acceptances. CCCI is proposed. Adaptive cognitive allocation is required, while its mechanism is not selected. Do not modify main.
